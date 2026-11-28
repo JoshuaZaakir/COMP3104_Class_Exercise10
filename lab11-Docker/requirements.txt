@@ -1,0 +1,3 @@
+# Author: Joshua Zaakir (101578900)
+Flask
+Redis

@@ -1,0 +1,15 @@
+# Author: Joshua Zaakir (101578900)
+# Based on the instructor Lab 10 service.
+apiVersion: v1
+kind: Service
+metadata:
+  name: hellodocker-nodeport
+spec:
+  type: NodePort
+  selector:
+    app: hellodocker
+  ports:
+    - name: http
+      port: 80
+      targetPort: 80
+      nodePort: 30080
