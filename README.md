@@ -1,11 +1,11 @@
 # Class Exercise 10 Services with Docker and Kubernetes Deployment
 
-Author: Joshua Zaakir  
-Student ID: 101578900  
-Course: COMP3104  
+Author: Joshua Zaakir
+Student ID: 101578900
+Course: COMP3104
 Date: November 28, 2026
 
-Docker Hub: https://hub.docker.com/r/joshuazaakir/hellodocker  
+Docker Hub: https://hub.docker.com/r/joshuazaakir/hellodocker
 GitHub: https://github.com/JoshuaZaakir/COMP3104_Class_Exercise10
 
 This exercise publishes my existing Lab 9 Flask image to Docker Hub, deploys three application replicas with a NodePort service in Minikube, and connects them to Redis through a ClusterIP service. The application displays my name, the pod hostname, and a shared visit counter.
